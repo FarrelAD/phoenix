@@ -32,6 +32,7 @@ PALETTE: dict[str, tuple[int, int, int]] = {
     "o": (234, 88, 12),  # #ea580c - Blaze orange
     "m": (245, 158, 11),  # #f59e0b - Molten amber
     "y": (253, 224, 71),  # #fde047 - Scorching gold
+    "p": (254, 243, 199),  # #fef3c7 - Luminous cream-gold facial plumage
     "w": (255, 251, 235),  # #fffbeb - White-hot eye / core highlight
 }
 
@@ -62,7 +63,7 @@ def load_csv_grid(csv_path: Path) -> list[list[str]]:
 
 
 def render_banner(
-    csv_path: Path, scale: int = 21, flip: bool = False
+    csv_path: Path, scale: int = 16, flip: bool = False
 ) -> tuple[Image.Image, tuple[int, int]]:
     """Render the CSV pixel grid and upscale cleanly with NEAREST."""
     grid = load_csv_grid(csv_path)
@@ -110,9 +111,10 @@ def main() -> None:
     parser.add_argument(
         "--scale",
         type=int,
-        default=21,
+        default=16,
         help=(
-            "Integer pixel block scale factor (default: 21 -> 1764x756 for 84x36 grid)."
+            "Integer pixel block scale factor "
+            "(default: 16 -> 1680x720 for 105x45 grid)."
         ),
     )
     parser.add_argument(
