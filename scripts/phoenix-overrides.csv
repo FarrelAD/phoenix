@@ -1,0 +1,10 @@
+# Non-destructive pixel overrides applied after 3D-to-CSV quantization.
+# Format: x,y,token (lines starting with # are comments)
+# Crisp eye glint & crimson iris touch-up for default closeup_cutin preset:
+23,14,y
+26,14,k
+27,14,k
+26,15,k
+27,15,w
+28,15,c
+27,16,c

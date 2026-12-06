@@ -1,0 +1,45 @@
+# Declarative 3D Scene, Pose, Layer, and Style Configuration for the Phoenix Banner
+# Edit values below and run: uv run python scripts/compile_scene.py
+
+[blender]
+# Leave empty to auto-detect Blender 5.x on Windows/PATH, or set an explicit path.
+executable = ""
+# Set to true if you sculpted/edited scene/phoenix.blend manually in Blender GUI
+# and want to render your saved .blend directly instead of regenerating the base rig.
+use_existing_blend = false
+export_glb = true
+
+[camera]
+# Presets: "closeup_cutin" | "soaring_three_quarter" | "custom"
+preset = "closeup_cutin"
+fov_deg = 34.0
+# Used when preset = "custom"
+location = [-0.65, -7.85, 1.25]
+look_at = [0.28, 0.0, 1.08]
+roll_deg = 0.0
+
+[pose]
+# Articulated 3D pivot offsets in degrees [X, Y, Z]
+body_rot_deg = [0.0, -8.0, 0.0]
+head_rot_deg = [0.0, 6.0, 4.0]
+near_wing_rot_deg = [0.0, 0.0, 0.0]
+far_wing_rot_deg = [0.0, 0.0, 0.0]
+tail_rot_deg = [0.0, 0.0, 0.0]
+
+[layers]
+head = true
+body = true
+near_wing = true
+far_wing = true
+tail = true
+flame_aura = true
+embers = true
+
+[style]
+# Themes: "obsidian_fire" | "solar_gold" | "crimson_eclipse"
+theme = "obsidian_fire"
+outline_thickness = 0.022
+render_samples = 16
+grid_width = 105
+grid_height = 45
+pixel_scale = 16

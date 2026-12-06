@@ -10,6 +10,7 @@ dependencies = [
 
 [dependency-groups]
 dev = [
+    "fake-bpy-module-latest>=20261031",
     "ruff>=0.9.0",
 ]
 

@@ -16,7 +16,8 @@ build/
 dist/
 *.egg-info/
 
-# OS & editor files
+# OS, Blender backup & editor files
+*.blend1
 .DS_Store
 Thumbs.db
 .vscode/
